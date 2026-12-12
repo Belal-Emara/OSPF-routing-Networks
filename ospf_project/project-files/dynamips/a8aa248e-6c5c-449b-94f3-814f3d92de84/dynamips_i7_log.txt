@@ -1,0 +1,45 @@
+Dec 12 01:50:30.211 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 12 01:50:30.211 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 61447.
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: hypervisor working_dir E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips 
+Dec 12 01:50:30.696 GENERAL: working_dir=E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: hypervisor working_dir E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips\6f662cbb-6726-472f-92e5-26799ef81461 
+Dec 12 01:50:30.696 GENERAL: working_dir=E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips\6f662cbb-6726-472f-92e5-26799ef81461
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm create R7 7 c7200 
+Dec 12 01:50:30.696 VM: VM R7 created.
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_con_tcp_port R7 5006 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: c7200 get_mac_addr R7 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm slot_add_binding R7 0 0 C7200-IO-FE 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_disk0 R7 0 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_exec_area R7 64 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_idle_pc R7 0x62cc930c 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_ios R7 C:/Users/USER/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S6.image 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: c7200 set_mac_addr R7 ca07.0874.0000 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_nvram R7 512 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm set_ram R7 512 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm slot_add_binding R7 1 0 PA-2FE-TX 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm slot_add_binding R7 2 0 PA-2FE-TX 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:30.696 HYPERVISOR: exec_cmd: vm slot_add_binding R7 3 0 PA-2FE-TX 
+Dec 12 01:50:33.118 HYPERVISOR: exec_cmd: nio create_udp udp-1e0d2f2e-46d6-4bea-9d44-b61dafbd0bd1 10004 127.0.0.1 10005 
+Dec 12 01:50:33.430 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R7 0 0 udp-1e0d2f2e-46d6-4bea-9d44-b61dafbd0bd1 
+Dec 12 01:50:33.430 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:34.071 HYPERVISOR: exec_cmd: nio create_udp udp-62ea71de-fd01-47df-af77-c97d43338702 10014 127.0.0.1 10015 
+Dec 12 01:50:34.071 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R7 1 1 udp-62ea71de-fd01-47df-af77-c97d43338702 
+Dec 12 01:50:34.071 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:50:37.649 HYPERVISOR: exec_cmd: nio create_udp udp-3f33ae37-51f4-4a18-a905-4611a87ffe1a 10038 127.0.0.1 10039 
+Dec 12 01:50:37.649 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R7 2 0 udp-3f33ae37-51f4-4a18-a905-4611a87ffe1a 
+Dec 12 01:50:37.649 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:51:19.052 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:51:19.052 HYPERVISOR: exec_cmd: vm extract_config R7 
+Dec 12 01:51:31.384 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:51:34.603 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:51:39.639 HYPERVISOR: exec_cmd: vm set_ghost_status R7 2 
+Dec 12 01:51:39.639 HYPERVISOR: exec_cmd: vm set_ghost_file R7 E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S6.image-512.ghost 
+Dec 12 01:51:39.639 HYPERVISOR: exec_cmd: vm get_status R7 
+Dec 12 01:51:39.655 HYPERVISOR: exec_cmd: vm set_config R7 configs\i7_startup-config.cfg 
+Dec 12 01:51:39.655 HYPERVISOR: exec_cmd: vm start R7 

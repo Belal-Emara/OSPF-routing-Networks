@@ -1,0 +1,46 @@
+Dec 12 01:50:31.446 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 12 01:50:31.446 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 61453.
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: hypervisor working_dir E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips 
+Dec 12 01:50:31.946 GENERAL: working_dir=E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: hypervisor working_dir E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips\9627f028-4ad6-4fb8-9287-b81d386cdb46 
+Dec 12 01:50:31.946 GENERAL: working_dir=E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips\9627f028-4ad6-4fb8-9287-b81d386cdb46
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: vm create R9 9 c7200 
+Dec 12 01:50:31.946 VM: VM R9 created.
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: vm set_con_tcp_port R9 5008 
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: c7200 get_mac_addr R9 
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:50:31.946 HYPERVISOR: exec_cmd: vm slot_add_binding R9 0 0 C7200-IO-FE 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm set_disk0 R9 0 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm set_exec_area R9 64 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm set_idle_pc R9 0x62cc930c 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm set_ios R9 C:/Users/USER/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S6.image 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: c7200 set_mac_addr R9 ca09.0254.0000 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm set_nvram R9 512 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm set_ram R9 512 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm slot_add_binding R9 1 0 PA-2FE-TX 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm slot_add_binding R9 2 0 PA-2FE-TX 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:50:31.961 HYPERVISOR: exec_cmd: vm slot_add_binding R9 3 0 PA-2FE-TX 
+Dec 12 01:50:32.774 HYPERVISOR: exec_cmd: nio create_udp udp-0ef09300-1bcc-4ad9-9c39-7661c704d3b8 10002 127.0.0.1 10003 
+Dec 12 01:50:33.102 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 0 0 udp-0ef09300-1bcc-4ad9-9c39-7661c704d3b8 
+Dec 12 01:50:33.102 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:50:33.571 HYPERVISOR: exec_cmd: nio create_udp udp-8a8d7281-173f-4376-8d37-1fb8357cf59f 10008 127.0.0.1 10009 
+Dec 12 01:50:33.586 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 1 0 udp-8a8d7281-173f-4376-8d37-1fb8357cf59f 
+Dec 12 01:50:33.586 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:51:19.052 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:51:19.052 HYPERVISOR: exec_cmd: vm extract_config R9 
+Dec 12 01:51:31.384 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:51:34.603 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:51:39.701 HYPERVISOR: exec_cmd: vm set_ghost_status R9 2 
+Dec 12 01:51:39.701 HYPERVISOR: exec_cmd: vm set_ghost_file R9 E:\projects\3rd_level_projects\Networks\project\test\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S6.image-512.ghost 
+Dec 12 01:51:39.717 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 01:51:39.717 HYPERVISOR: exec_cmd: vm set_config R9 configs\i9_startup-config.cfg 
+Dec 12 01:51:39.717 HYPERVISOR: exec_cmd: vm start R9 
+Dec 12 04:10:06.518 HYPERVISOR: exec_cmd: nio create_udp udp-fd3e8400-6f3f-46f8-9fd8-8c3e7d245b7e 10084 127.0.0.1 10085 
+Dec 12 04:10:07.143 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R9 1 1 udp-fd3e8400-6f3f-46f8-9fd8-8c3e7d245b7e 
+Dec 12 04:10:07.143 HYPERVISOR: exec_cmd: vm get_status R9 
+Dec 12 04:10:07.143 HYPERVISOR: exec_cmd: vm slot_enable_nio R9 1 1 
